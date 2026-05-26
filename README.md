@@ -11,7 +11,7 @@
 
 ## Objetivo
 
-Implementar una Rutina de Servicio de Interrupción (ISR) personalizada en ensamblador x86 que reemplaza temporalmente el handler del **IRQ1 (teclado)**, programar el **PIC 8259A** para enmascarar y desenmascarar interrupciones, y verificar el flujo completo de atención de interrupción hardware en DOSBox.
+Se Implementa una Rutina de Servicio de Interrupción (ISR) personalizada en ensamblador x86 que reemplaza temporalmente el handler del **IRQ1 (teclado)**, programar el **PIC 8259A** para enmascarar y desenmascarar interrupciones, y verificar el flujo completo de atención de interrupción hardware en DOSBox.
 
 ---
 
